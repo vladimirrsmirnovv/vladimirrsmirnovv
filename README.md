@@ -59,7 +59,7 @@ Product analytics and data-driven decision-making for the Shopping SuperApp prod
 ### 🏆 Data Science Competitions
 
 - **[Growth Gradient: X5 Tech × HSE](https://github.com/vladimirrsmirnovv/X5_Tech_Contest_Time_Series) (2026):** Finalist | **8th / 210 teams**
-- **[E-CUP Students: Ozon Tech](https://github.com/vladimirrsmirnovv/E_CUP_Students_Ozon_Tech) (2026):** Search User Value track | **Public leaderboard: 20th / 312** | **Private leaderboard: 33rd / 312**
+- **[E-CUP Students: Ozon Tech](https://github.com/vladimirrsmirnovv/E_CUP_Students_Ozon_Tech) (2026):** Search User Value track | **Public leaderboard: 20th / 312 teams** | **Private leaderboard: 33rd / 312 teams**
 
 ### 🎓 Education
 
